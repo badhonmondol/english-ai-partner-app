@@ -1,0 +1,38 @@
+{
+  "configurations": [
+    {
+      "name": "Android arm64-v8a",
+      "compilerPath": "C:/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe",
+      "compilerArgs": [
+        "--target=aarch64-none-linux-android24"
+      ],
+      "intelliSenseMode": "windows-clang-arm64",
+      "cStandard": "c11",
+      "cppStandard": "c++17",
+      "defines": [
+        "ANDROID",
+        "__ANDROID_API__=24",
+        "GGML_USE_NEON"
+      ],
+      "includePath": [
+        "${workspaceFolder}/android/app/src/main/cpp",
+        "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/include",
+        "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/ggml/include",
+        "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/ggml/src",
+        "C:/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include",
+        "C:/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/android/app/src/main/cpp",
+          "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/include",
+          "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/ggml/include",
+          "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/ggml/src",
+          "C:/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,50 @@
+name: english_ai_partner
+description: Personal AI English Learning Partner
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Permissions
+  permission_handler: ^11.3.0
+  
+  # Speech & Audio
+  speech_to_text: ^7.3.0
+  flutter_tts: ^3.8.5
+  
+  # UI & Animation
+  animate_do: ^5.1.0
+  lottie: ^3.0.0
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+  glassmorphism: ^3.0.0
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+  
+  # Audio Visualization
+  avatar_glow: ^3.0.1
+  
+  # Haptics
+  vibration: ^3.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/models/
